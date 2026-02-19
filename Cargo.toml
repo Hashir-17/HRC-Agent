@@ -1,0 +1,14 @@
+[package]
+name = "hrc_agent"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+aya = "0.12"
+tokio = { version = "1", features = ["full"] }
+warp = "0.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+linemux = "0.3"
+sysinfo = "0.30" # Add this for system metrics
+futures-util = "0.3" # Add this for stream handling
